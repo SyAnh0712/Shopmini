@@ -1,0 +1,62 @@
+﻿namespace Shopmini
+{
+    partial class HoaDon
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.reportHoaDon = new Microsoft.Reporting.WinForms.ReportViewer();
+            this.SuspendLayout();
+            // 
+            // reportHoaDon
+            // 
+            this.reportHoaDon.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.reportHoaDon.Location = new System.Drawing.Point(0, 0);
+            this.reportHoaDon.Name = "ReportViewer";
+            this.reportHoaDon.Size = new System.Drawing.Size(621, 426);
+            this.reportHoaDon.TabIndex = 0;
+            // 
+            // HoaDon
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(621, 426);
+            this.Controls.Add(this.reportHoaDon);
+            this.Name = "HoaDon";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "Hóa đơn";
+            this.Load += new System.EventHandler(this.HoaDon_Load);
+            this.ResumeLayout(false);
+
+        }
+
+        #endregion
+
+        private Microsoft.Reporting.WinForms.ReportViewer reportHoaDon;
+        
+
+        }
+    }
